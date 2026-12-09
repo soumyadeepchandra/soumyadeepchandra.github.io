@@ -172,7 +172,7 @@ layout: shell
           <span class="news-dot" aria-hidden="true"></span>
           <time datetime="{{ item.date | date_to_xmlschema }}">{% if item.date_label %}{{ item.date_label }}{% else %}{{ item.date | date: '%b %Y' }}{% endif %}</time>
           <div class="news-card">
-            {% if item.kind == 'award' %}<span class="news-kind">Award</span>{% else %}<span class="news-kind">Paper</span>{% endif %}
+            {% if item.kind == 'award' %}<span class="news-kind">Award</span>{% elsif item.kind == 'milestone' %}<span class="news-kind">Milestone</span>{% else %}<span class="news-kind">Paper</span>{% endif %}
             <div class="news-text">{% if item.inline %}{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}{% else %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endif %}</div>
           </div>
         </li>

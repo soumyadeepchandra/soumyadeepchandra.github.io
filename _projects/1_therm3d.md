@@ -6,7 +6,7 @@ importance: 1
 category: thermal modeling & AI for hardware
 related_publications: true
 paper: chandra2026therm3d
-venue: Under review · DATE 2027
+venue: Under review · DAC 2027
 result: 1.09 °C RMSE, ~10,000–20,000× faster than FEM
 tools: [Neural Operators, Physics-Informed ML, COMSOL]
 ---

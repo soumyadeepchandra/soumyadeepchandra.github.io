@@ -30,10 +30,11 @@ Personal academic/job-market website for Soumyadeep Chandra (Ph.D. candidate, EC
 - Hero: the line under the name is `subtitle` in `_data/profiles.yml` (old al-folio wording). The hero grid's children are flat so phones reorder them to name, subtitle, photo + icons, then the rest. Publication cards no longer show a "Selected" pill.
 - Home section order: About, Skills, Background, News, Research, Contact (nav matches). On phones (<=720px) elements with class `m-box` (timelines, honors, news, project grid) become scroll boxes with the first item highlighted; skill chips scroll sideways with the first chip highlighted.
 - **CSS gotcha:** the build's minifier mangles `calc(var(--x) + 8px)` into invalid CSS. Don't put `var()` inside `calc()` in `home.scss`; use the Sass `$nav-h` variable instead.
-- News items have `kind: paper|award` and an optional `date_label` (shows the year only when the month is unknown).
+- News items have `kind: paper|award|milestone` and an optional `date_label` (shows the year only when the month is unknown).
 - **Paper images (all 9 added 2026-11-16, flattened on white, max 1600px wide):** put one image per paper at `assets/img/publication_preview/<bibkey>.png` (or .jpg/.webp/.gif). It appears on the publication card and the matching project card. Keys: chandra2026therm3d, chandra2025thermal, chandra2025remap, alwis2026loss, chandra2025viper, chowdhury2024opel, chowdhury2024visual, chandra2023axonal, mazumder2022hadamard.
 - PurgeCSS runs on the built CSS: any class that JS adds must appear as a literal string in the JS, or its styles get stripped.
-- News dates to confirm: Therm3D under review ("2026"), Magoon award ("2022"), PwC award ("2019"); OPEL acceptance is set to Sep 2024 (NeurIPS 2024 decision date).
+- 2026-12-09: Therm3D moved from DATE 2027 to under review at DAC 2027 (news, project venue, bib). Added a "Passed Ph.D. prelims" news item (Jan 2026, `kind: milestone`).
+- News dates to confirm: Therm3D under review at DAC 2027 ("2026"), Magoon award ("2022"), PwC award ("2019"); OPEL acceptance is set to Sep 2024 (NeurIPS 2024 decision date).
 
 ## Files customized (everything else is stock al-folio)
 - `_config.yml`: name, description, keywords, favicon 🔥, url `https://soumyadeepchandra.github.io`, scholar last_name [Chandra] / first_name [Soumyadeep, S.], jekyll_get_json disabled.
