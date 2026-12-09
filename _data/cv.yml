@@ -12,7 +12,7 @@
     - name: Location
       value: West Lafayette, IN, USA
     - name: Expected Graduation
-      value: Spring 2027
+      value: Spring/Summer 2027
 
 - title: Research Focus
   type: list
@@ -56,13 +56,15 @@
       description:
         - title: "Video Understanding & Temporal Learning"
           contents:
-            - "REMAP (under review): weakly supervised procedure-learning framework using regularized partial Gromov–Wasserstein optimal transport to discover temporal correspondences across unaligned instructional videos; partial matching handles missing, reordered, and unmatched procedural steps."
+            - "REMAP (under review): weakly supervised procedure-learning framework using regularized partial Gromov–Wasserstein optimal transport to discover temporal correspondences across unaligned instructional videos; partial matching handles missing, reordered, and unmatched procedural steps across multiple video demonstrations."
+            - "REMAP results: relative gains of 11.6% F1 and 19.6% IoU on EgoProceL and 41% F1 on third-person benchmarks."
             - "OPEL (NeurIPS 2024): co-developed an optimal-transport-guided framework for discovering procedural steps from temporally unstructured video across first- and third-person viewpoints; learned step-level representations through temporal alignment across demonstrations."
-            - "ViPeR (IEEE Access 2025): self-supervised video representation learning that captures temporal structure and action-level information from unlabeled videos for surgical phase recognition."
+            - "OPEL results: relative gains of 26.9% F1 and 22.4% IoU on EgoProceL and 46.2% F1 on third-person benchmarks."
+            - "ViPeR (IEEE Access 2025): self-supervised video representation learning that captures temporal structure and action-level information from unlabeled videos for surgical phase recognition; 91.7% and 66.4% phase recognition accuracy on Cholec80 and UroSlice, respectively."
         - title: "Structured Visual Understanding & Data-Centric AI"
           contents:
             - "Loss Knows Best (under review): uses model-loss trajectories to identify mislabeled and noisy video training samples, improving annotation-error detection and training-data reliability."
-            - "Visual Syntactical Understanding (IEEE Access 2024): structured visual representations that model compositional, semantic, and syntactic relationships among objects in complex scenes."
+            - "Image Grammar – Visual Syntactical Understanding (IEEE Access 2024): structured visual representations that model compositional, semantic, and syntactic relationships among objects in complex scenes."
         - title: "Scientific Machine Learning & Efficient AI"
           contents:
             - "Therm3D (under review): point-cloud latent neural operator with coordinate-conditioned decoding and autoregressive rollout for long-horizon 3D prediction; automated synthetic-data pipeline; 1.09 °C RMSE and 10,000–20,000× speedup over FEM."
@@ -74,8 +76,8 @@
     - "<b>S. Chandra</b> and K. Roy, “REMAP: Regularized Matching and Partial Alignment of Video Embeddings,” arXiv:2509.24382, <i>Under Review at CVPR</i>, 2027."
     - "S. S. Chowdhury, <b>S. Chandra</b>, and K. Roy, “OPEL: Optimal Transport Guided ProcedurE Learning,” <i>Advances in NeurIPS</i>, 2024."
     - "<b>S. Chandra</b>, S. S. Chowdhury, C. Yong, C. P. Sundaram, and K. Roy, “ViPeR: Vision-based Surgical Phase Recognition,” <i>IEEE Access</i>, 2025."
+    - "P. Alwis*, <b>S. Chandra*</b>, D. Ravikumar, and K. Roy, “Loss Knows Best: Detecting Annotation Errors in Videos via Loss Trajectories,” arXiv:2602.15154, <i>Under Review at WACV</i>, 2027."
     - "S. S. Chowdhury, <b>S. Chandra</b>, and K. Roy, “Towards Visual Syntactical Understanding,” <i>IEEE Access</i>, 2024."
-    - "P. Alwis*, <b>S. Chandra*</b>, D. Ravikumar, and K. Roy, “Loss Knows Best: Detecting Annotation Errors in Videos via Loss Trajectories,” arXiv:2602.15154, <i>Under Review at WACV</i>, 2026."
     - "<b>S. Chandra</b>, S. S. Chowdhury, and K. Roy, “Therm3D: Physics-Aware Neural Operator for Transient Thermal Modeling in 3D Heterogeneous Integration Systems,” <i>Under Review at DAC</i>, 2027."
     - "<b>S. Chandra</b>, S. S. Chowdhury, and K. Roy, “2D-ThermAl: Physics-Informed Framework for Thermal Analysis of Circuits using Generative AI,” <i>IEEE TCAD</i>, 2025."
     - "<b>S. Chandra</b>, R. Chatterjee, Z. T. Olmsted, A. Mukherjee, and J. L. Paluh, “Axonal Transport During Injury on a Theoretical Axon,” <i>Frontiers in Cellular Neuroscience</i>, 2023."
