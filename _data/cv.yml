@@ -17,49 +17,69 @@
 - title: Research Focus
   type: list
   contents:
-    - Semiconductor thermal modeling, 3D heterogeneous integration (3DHI), advanced packaging, and AI for hardware.
-    - High-fidelity COMSOL finite-element simulation workflows and physics-informed surrogate models for fast steady-state and transient chip-temperature prediction.
-    - Background in VLSI design, circuit power and thermal analysis, and physics-informed machine learning.
+    - Ph.D. researcher in Electrical and Computer Engineering at Purdue University specializing in <b>video understanding, temporal representation learning, and computer vision</b>.
+    - Develops learning frameworks for action segmentation, procedure discovery, and temporal alignment across egocentric and third-person videos using self-supervised learning and optimal transport.
+    - Research interests include structured visual reasoning and data-centric AI.
 
 - title: Education
   type: time_table
   contents:
     - title: Ph.D. in Electrical and Computer Engineering
       institution: Purdue University, West Lafayette, IN
-      year: 2021 – Present
+      year: Jan. 2021 – Present
       description:
         - "GPA: 3.88/4.00"
         - "Advisor: Prof. Kaushik Roy"
-        - "Coursework: AI for Hardware, MOS VLSI Design, Advanced VLSI, Algorithms, Deep Learning, Reinforcement Learning"
+        - "Coursework: Deep Learning, Reinforcement Learning, Algorithms, AI for Hardware"
     - title: B.E. (Hons.) in Electronics and Telecommunication Engineering
       institution: Jadavpur University, Kolkata, India
-      year: 2016 – 2020
+      year: Aug. 2016 – May 2020
       description:
         - "GPA: 9.48/10.00"
+
+- title: Technical Skills
+  type: map
+  contents:
+    - name: Computer Vision
+      value: Video Understanding, Action Segmentation, Procedure Learning, Temporal Alignment, Visual Representation Learning, Structured Scene Understanding
+    - name: Machine Learning
+      value: Self-Supervised Learning, Deep Learning, Optimal Transport, Gromov–Wasserstein Matching, Neural Operators, Physics-Informed ML
+    - name: Programming & Frameworks
+      value: Python, PyTorch, TensorFlow, C/C++, MATLAB, Git, Bash, Linux
 
 - title: Research Experience
   type: time_table
   contents:
     - title: Graduate Research Assistant
       institution: Nanoelectronics Research Lab, Purdue University, West Lafayette, IN
-      year: 2023 – Present
+      year: Jan. 2023 – Present
       description:
-        - "Therm3D (under review): physics-aware neural operator for steady-state and transient thermal analysis of 3DHI systems; automated COMSOL–Python FEM data pipeline; point-cloud latent neural operator with autoregressive rollout; 1.09 °C RMSE at ~10,000–20,000× faster than FEM."
-        - "2D-ThermAl (IEEE TCAD 2025): physics-informed hybrid U-Net for circuit thermal prediction on 200+ COMSOL-simulated configurations; 0.71 °C RMSE at ~200× faster than COMSOL FEM; full-scale RMSE below 2.2% over 25–95 °C."
-        - "Video & scene understanding: REMAP (partial Gromov–Wasserstein OT for procedure learning), OPEL (NeurIPS 2024), ViPeR (IEEE Access 2025)."
-        - "Semantic & syntactic understanding: Image Grammar (IEEE Access 2024), Loss Knows Best (annotation-error detection, under review)."
+        - title: "Video Understanding & Temporal Learning"
+          contents:
+            - "REMAP (under review): weakly supervised procedure-learning framework using regularized partial Gromov–Wasserstein optimal transport to discover temporal correspondences across unaligned instructional videos; partial matching handles missing, reordered, and unmatched procedural steps."
+            - "OPEL (NeurIPS 2024): co-developed an optimal-transport-guided framework for discovering procedural steps from temporally unstructured video across first- and third-person viewpoints; learned step-level representations through temporal alignment across demonstrations."
+            - "ViPeR (IEEE Access 2025): self-supervised video representation learning that captures temporal structure and action-level information from unlabeled videos for surgical phase recognition."
+        - title: "Structured Visual Understanding & Data-Centric AI"
+          contents:
+            - "Loss Knows Best (under review): uses model-loss trajectories to identify mislabeled and noisy video training samples, improving annotation-error detection and training-data reliability."
+            - "Visual Syntactical Understanding (IEEE Access 2024): structured visual representations that model compositional, semantic, and syntactic relationships among objects in complex scenes."
+        - title: "Scientific Machine Learning & Efficient AI"
+          contents:
+            - "Therm3D (under review): point-cloud latent neural operator with coordinate-conditioned decoding and autoregressive rollout for long-horizon 3D prediction; automated synthetic-data pipeline; 1.09 °C RMSE and 10,000–20,000× speedup over FEM."
+            - "2D-ThermAl (IEEE TCAD 2025): hybrid U-Net with positional embeddings, feature fusion, and physics-informed regularization; 0.71 °C RMSE and 200× faster inference than FEM across circuit configurations."
 
-- title: Technical Skills
-  type: map
+- title: Publications
+  type: list
   contents:
-    - name: Modeling
-      value: 3D Heterogeneous Integration (3DHI), Thermal Management, Finite Element Method (FEM), Steady-State and Transient Thermal Analysis, Power and Hotspot Modeling
-    - name: Simulation & EDA
-      value: COMSOL Multiphysics, Cadence Celsius, Cadence Virtuoso, HSPICE, Verilog
-    - name: Programming
-      value: Python, MATLAB, Git, Bash, C, C++, Linux, Numerical Modeling
-    - name: Machine Learning
-      value: PyTorch, TensorFlow, Neural Operators, Physics-Informed ML, Deep Learning
+    - "<b>S. Chandra</b> and K. Roy, “REMAP: Regularized Matching and Partial Alignment of Video Embeddings,” arXiv:2509.24382, <i>Under Review at CVPR</i>, 2027."
+    - "S. S. Chowdhury, <b>S. Chandra</b>, and K. Roy, “OPEL: Optimal Transport Guided ProcedurE Learning,” <i>Advances in NeurIPS</i>, 2024."
+    - "<b>S. Chandra</b>, S. S. Chowdhury, C. Yong, C. P. Sundaram, and K. Roy, “ViPeR: Vision-based Surgical Phase Recognition,” <i>IEEE Access</i>, 2025."
+    - "S. S. Chowdhury, <b>S. Chandra</b>, and K. Roy, “Towards Visual Syntactical Understanding,” <i>IEEE Access</i>, 2024."
+    - "P. Alwis*, <b>S. Chandra*</b>, D. Ravikumar, and K. Roy, “Loss Knows Best: Detecting Annotation Errors in Videos via Loss Trajectories,” arXiv:2602.15154, <i>Under Review at WACV</i>, 2026."
+    - "<b>S. Chandra</b>, S. S. Chowdhury, and K. Roy, “Therm3D: Physics-Aware Neural Operator for Transient Thermal Modeling in 3D Heterogeneous Integration Systems,” <i>Under Review at DAC</i>, 2027."
+    - "<b>S. Chandra</b>, S. S. Chowdhury, and K. Roy, “2D-ThermAl: Physics-Informed Framework for Thermal Analysis of Circuits using Generative AI,” <i>IEEE TCAD</i>, 2025."
+    - "<b>S. Chandra</b>, R. Chatterjee, Z. T. Olmsted, A. Mukherjee, and J. L. Paluh, “Axonal Transport During Injury on a Theoretical Axon,” <i>Frontiers in Cellular Neuroscience</i>, 2023."
+    - "P. Mazumder, <b>S. Chandra</b>, S. Rana, M. Mukhopadhyay, and M. K. Naskar, “Parallel hardware implementation of Walsh Hadamard transform,” <i>Journal of Scientific & Industrial Research</i>, 2022."
 
 - title: Teaching Experience
   type: time_table
@@ -77,12 +97,12 @@
   contents:
     - title: Assistant Consultant
       institution: PricewaterhouseCoopers, Kolkata, India
-      year: 2020
+      year: Aug. 2020 – Dec. 2020
       description:
         - Developed frontend and backend enterprise systems using Microsoft Azure for a large retail client.
     - title: Research Assistant
       institution: Jadavpur University, Kolkata, India
-      year: 2017 – 2020
+      year: Jan. 2017 – Dec. 2020
       description:
         - Developed mathematical models of molecular motor transport in neuronal axons (Frontiers in Cellular Neuroscience, 2023).
         - Developed tensor-product-based algorithms for hardware implementation of discrete transforms using FPGA architectures (J. Scientific & Industrial Research, 2022).
@@ -102,4 +122,4 @@
 - title: Reviewer Service
   type: list
   contents:
-    - NeurIPS, AAAI (Program Committee), ICLR, ICML, WACV, MICCAI, TMI, TCDS, ISCAS
+    - NeurIPS, AAAI (Program Committee), CVPR, ICLR, ICML, WACV, MICCAI, TMI, TCDS, ISCAS
