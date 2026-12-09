@@ -28,30 +28,30 @@ both:
   label: Both
   path: /
   eyebrow: Graduating Spring 2027 · Open to full-time roles
-  headline: Physics-aware AI for <span class="hl">chips</span> and <span class="hl">video</span>.
+  headline: Learning structure from <span class="hl">video</span> and <span class="hl">space-time</span> signals.
   lede: >-
-    I build models of signals that evolve over space and time: heat spreading through 3D-integrated chips,
-    and actions unfolding across video. Working on both lets me carry ideas between physical simulation
-    and visual understanding.
-  about_title: Two research threads, one core skill.
-  research_order: [thermal, video]
+    I build models that learn how signals evolve over time: procedures unfolding across unaligned video
+    (NeurIPS 2024) and heat spreading through 3D-integrated chips. My focus is temporal alignment,
+    representation learning and weak supervision for video understanding.
+  about_title: Video understanding, grounded in spatiotemporal modeling.
+  research_order: [video, thermal]
   research_default: all
-  skills_order: [Thermal Modeling, Video & Vision, Machine Learning, EDA & Hardware, Programming]
-  contact_title: Chips run hot. Videos run long. I model both.
+  skills_order: [Video & Vision, Machine Learning, Programming, Thermal Modeling, EDA & Hardware]
+  contact_title: Videos run long. Chips run hot. I model both.
   contact_text: >-
-    I'm finishing my Ph.D. in Spring 2027 and looking for full-time roles in thermal modeling and AI for
-    hardware, in video and scene understanding, and especially where the two meet. Drop me a line.
+    I'm finishing my Ph.D. in Spring 2027 and looking for full-time research scientist and ML engineer roles
+    in video understanding, multimodal and scene understanding, and spatiotemporal modeling. Drop me a line.
   bio: |
     I am a Ph.D. candidate in Electrical and Computer Engineering at Purdue University, advised by <a href="https://engineering.purdue.edu/NRL/Group">Prof. Kaushik Roy</a> in the Nanoelectronics Research Laboratory. I received my B.E. (Hons.) in Electronics and Telecommunication Engineering from Jadavpur University, India.
 
-    My research has two threads that share one core skill: **learning how structured signals evolve over space and time**.
+    My research centers on **learning how structured signals evolve over space and time**, with a focus on **video understanding**.
 
-    - **Thermal modeling & AI for hardware.** I build COMSOL finite-element workflows and physics-informed surrogate models for 3D heterogeneous integration (3DHI) and advanced packaging. **Therm3D** predicts transient 3D temperature fields at 1.09 °C RMSE, ~10,000–20,000× faster than FEM, and **2D-ThermAl** (IEEE TCAD) reaches 0.71 °C RMSE at ~200× the speed of COMSOL.
-    - **Video & scene understanding.** I develop optimal-transport methods that align and segment unaligned video: **OPEL** (NeurIPS 2024) and **REMAP** for procedure learning, **ViPeR** (IEEE Access) for surgical phase recognition, and **Loss Knows Best** for finding annotation errors in video datasets.
+    - **Video & scene understanding.** I develop optimal-transport and representation-learning methods that align, segment and audit unaligned, weakly labeled video: **OPEL** (NeurIPS 2024) and **REMAP** for procedure learning across first- and third-person video, **ViPeR** (IEEE Access) for surgical phase recognition, and **Loss Knows Best** for finding annotation errors in video datasets.
+    - **Spatiotemporal modeling for hardware.** I also build physics-informed neural operators that predict how heat evolves in 3D-integrated chips: **Therm3D** (1.09 °C RMSE, ~10,000–20,000× faster than FEM) and **2D-ThermAl** (IEEE TCAD).
 
-    The two threads reinforce each other. A transient temperature map and a video are both fields that change over time, so methods move between them: neural operators and autoregressive rollout on one side, temporal alignment and representation learning on the other. I can take a problem from first-principles simulation and data generation through to a trained, deployable model.
+    The two threads share the same toolkit: temporal alignment, autoregressive rollout, learning from large datasets with weak or noisy labels, and models that respect structure in the data. I can take a problem from data generation and curation through to a trained, deployable model.
 
-    I am a finalist for the 2026 Qualcomm Innovation Fellowship and an ICML 2026 Golden Reviewer. **I graduate in Spring 2027.**
+    I am a finalist for the 2026 Qualcomm Innovation Fellowship, an ICML 2026 Golden Reviewer, and a reviewer for NeurIPS, ICLR, ICML, WACV and MICCAI. **I graduate in Spring 2027.**
 
 thermal:
   label: Thermal
